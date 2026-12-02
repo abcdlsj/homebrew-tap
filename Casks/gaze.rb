@@ -2,9 +2,9 @@
 # frozen_string_literal: true
 
 cask "gaze" do
-  version "0.2.6"
+  version "0.2.10"
 
-  sha256 "c2360027cd6486ba1770d525dda8aea79266ee333cc6ae4514157d884824a5ab"
+  sha256 "6b72b783ffb5f30313a4e11821481646a6e859633db705b91251d37ca38fe112"
 
   url "https://github.com/abcdlsj/gaze/releases/download/v#{version}/gaze_#{version}_darwin_universal.dmg"
   name "Gaze"
