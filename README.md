@@ -30,7 +30,7 @@ brew upgrade --cask               # casks
 | `gaze` | cask | 0.2.10 | Fast screenshot, scrolling capture and annotation for macOS and Windows |
 | `hark` | cask | 0.2.5 | Local-first API workbench for humans and agents |
 | `kip` | cask | 0.2.18 | Quiet, cross-platform desktop coding agent built with Electrobun and Pi |
-| `sumi` | cask | 6.2.1 | Self-hosted team chat where AI agents work as teammates |
+| `sumi` | cask | 6.2.2 | Self-hosted team chat where AI agents work as teammates |
 | `warren` | cask | 0.45.0 | Workbench that stays running on your machine, reachable from any client |
 <!-- table:end -->
 
