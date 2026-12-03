@@ -44,6 +44,7 @@ brew upgrade --cask               # casks
 Casks/      GUI apps (.app / .dmg / .zip), installed into /Applications
 Formula/    command line tools, installed into the Homebrew prefix and linked onto PATH
 scripts/    readme-table.sh regenerates the table above from the .rb files
+            bump-cask.py refreshes a cask's version/url/sha256 from a release
 ```
 
 A single tap holds any number of casks and formulae: add `Casks/<name>.rb` or
@@ -57,7 +58,19 @@ the sha256 of both architecture dmgs for `kip.rb`, and
 [abcdlsj/hark](https://github.com/abcdlsj/hark) / [abcdlsj/eave](https://github.com/abcdlsj/eave) /
 [abcdlsj/gaze](https://github.com/abcdlsj/gaze) pin their universal dmgs.
 
-`gauge.rb` and `warren.rb` are written by hand because those repos do not publish a cask:
+Casks for [beck](https://github.com/abcdlsj/beck), [zoet](https://github.com/abcdlsj/zoet),
+[quiet](https://github.com/abcdlsj/quiet) and [lull](https://github.com/abcdlsj/lull) are
+maintained here with `scripts/bump-cask.py`, which reads the release (SHA256SUMS.txt when the
+repo publishes one, otherwise it hashes the dmg):
+
+```sh
+scripts/bump-cask.py gauge              # latest release
+scripts/bump-cask.py quiet v0.5.13      # explicit tag
+scripts/bump-cask.py beck --dry-run     # print version + checksum, write nothing
+scripts/readme-table.sh                 # refresh the table
+```
+
+`warren.rb` is written by hand because that repo does not publish a cask:
 [gauge](https://github.com/abcdlsj/gauge) ships `Gauge-<version>-macos-universal.dmg`, and
 [warren](https://github.com/abcdlsj/warren) ships an arm64-only `Warren-<version>.dmg`.
 Update the version, sha256 and url together when either releases.
