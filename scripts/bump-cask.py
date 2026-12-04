@@ -35,6 +35,7 @@ SPECS = {
     "gauge": ("gauge", {"default": "https://github.com/abcdlsj/gauge/releases/download/v{version}/Gauge-{version}-macos-universal.dmg"}),
     "eave": ("eave", {"default": "https://github.com/abcdlsj/eave/releases/download/v{version}/eave_{version}_darwin_universal.dmg"}),
     "hark": ("hark", {"default": "https://github.com/abcdlsj/hark/releases/download/v{version}/hark_{version}_darwin_universal.dmg"}),
+    "waystone": ("waystone", {"default": "https://github.com/abcdlsj/Waystone/releases/download/v{version}/Waystone-{version}-aarch64.dmg"}),
     "kip": ("kip", {
         "arm": "https://github.com/abcdlsj/kip/releases/download/v{version}/stable-macos-arm64-Kip.dmg",
         "intel": "https://github.com/abcdlsj/kip/releases/download/v{version}/stable-macos-x64-Kip.dmg",
