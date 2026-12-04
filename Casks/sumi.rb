@@ -19,7 +19,7 @@ cask "sumi" do
   desc "Self-hosted team chat where AI agents work as teammates"
   homepage "https://github.com/abcdlsj/sumi"
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "Sumi.app"
 
