@@ -27,7 +27,7 @@ brew upgrade --cask               # casks
 | `weft` | formula | 0.7.4 | Single-binary ingress that fronts your local services behind one port |
 | `beck` | cask | 0.4.9 | Local-first keyboard command palette for macOS |
 | `eave` | cask | 0.4.0 | Native menu bar manager with Notch integration |
-| `gauge` | cask | 0.9.8 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
+| `gauge` | cask | 0.9.9 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
 | `gaze` | cask | 0.2.10 | Fast screenshot, scrolling capture and annotation for macOS and Windows |
 | `hark` | cask | 0.2.5 | Local-first API workbench for humans and agents |
 | `kip` | cask | 0.2.23 | Quiet, cross-platform desktop coding agent built with Electrobun and Pi |
