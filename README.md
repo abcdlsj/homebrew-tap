@@ -25,7 +25,7 @@ brew upgrade --cask               # casks
 | `drun` | formula | 0.5.0 | Refresh a Docker container with the latest image, keeping its runtime config |
 | `ember` | formula | 0.1.0 | Terminal-first Emby client with mpv playback and remote sync |
 | `weft` | formula | 0.7.4 | Single-binary ingress that fronts your local services behind one port |
-| `beck` | cask | 0.4.8 | Local-first keyboard command palette for macOS |
+| `beck` | cask | 0.4.9 | Local-first keyboard command palette for macOS |
 | `eave` | cask | 0.3.5 | Native menu bar manager with Notch integration |
 | `gauge` | cask | 0.9.8 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
 | `gaze` | cask | 0.2.10 | Fast screenshot, scrolling capture and annotation for macOS and Windows |
@@ -35,6 +35,7 @@ brew upgrade --cask               # casks
 | `quiet` | cask | 0.5.12 | Local-first personal writing and knowledge system |
 | `sumi` | cask | 6.6.2 | Self-hosted team chat where AI agents work as teammates |
 | `warren` | cask | 0.45.0 | Workbench that stays running on your machine, reachable from any client |
+| `waystone` | cask | 0.1.3 | Remote desktop controller with WebRTC port forwarding |
 | `zoet` | cask | 0.6.1 | Modular video player built with Tauri v2 and libmpv |
 <!-- table:end -->
 
