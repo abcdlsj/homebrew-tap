@@ -25,7 +25,7 @@ brew upgrade --cask               # casks
 | `drun` | formula | 0.5.0 | Refresh a Docker container with the latest image, keeping its runtime config |
 | `ember` | formula | 0.1.0 | Terminal-first Emby client with mpv playback and remote sync |
 | `weft` | formula | 0.7.4 | Single-binary ingress that fronts your local services behind one port |
-| `beck` | cask | 0.4.7 | Local-first keyboard command palette for macOS |
+| `beck` | cask | 0.4.8 | Local-first keyboard command palette for macOS |
 | `eave` | cask | 0.3.4 | Native menu bar manager with Notch integration |
 | `gauge` | cask | 0.9.8 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
 | `gaze` | cask | 0.2.10 | Fast screenshot, scrolling capture and annotation for macOS and Windows |
