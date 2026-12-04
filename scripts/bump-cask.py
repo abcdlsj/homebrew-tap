@@ -36,6 +36,7 @@ SPECS = {
     "eave": ("eave", {"default": "https://github.com/abcdlsj/eave/releases/download/v{version}/eave_{version}_darwin_universal.dmg"}),
     "hark": ("hark", {"default": "https://github.com/abcdlsj/hark/releases/download/v{version}/hark_{version}_darwin_universal.dmg"}),
     "waystone": ("waystone", {"default": "https://github.com/abcdlsj/Waystone/releases/download/v{version}/Waystone-{version}-aarch64.dmg"}),
+    "gaze": ("gaze", {"default": "https://github.com/abcdlsj/gaze/releases/download/v{version}/gaze_{version}_darwin_universal.dmg"}),
     "kip": ("kip", {
         "arm": "https://github.com/abcdlsj/kip/releases/download/v{version}/stable-macos-arm64-Kip.dmg",
         "intel": "https://github.com/abcdlsj/kip/releases/download/v{version}/stable-macos-x64-Kip.dmg",
