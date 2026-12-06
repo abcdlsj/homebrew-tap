@@ -32,7 +32,7 @@ brew upgrade --cask               # casks
 | `hark` | cask | 0.2.5 | Local-first API workbench for humans and agents |
 | `kip` | cask | 0.2.23 | Quiet, cross-platform desktop coding agent built with Electrobun and Pi |
 | `lull` | cask | 0.4.6 | Eye-care companion that dims and warms your screen on a rhythm |
-| `quiet` | cask | 0.7.0 | Local-first personal writing and knowledge system |
+| `quiet` | cask | 0.8.0 | Local-first personal writing and knowledge system |
 | `sumi` | cask | 6.11.0 | Self-hosted team chat where AI agents work as teammates |
 | `warren` | cask | 0.45.0 | Workbench that stays running on your machine, reachable from any client |
 | `waystone` | cask | 0.1.4 | Remote desktop controller with WebRTC port forwarding |
