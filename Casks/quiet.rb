@@ -2,15 +2,15 @@
 # frozen_string_literal: true
 
 cask "quiet" do
-  version "0.6.1"
+  version "0.7.0"
 
   on_arm do
-    sha256 "aa01a48db10b91ce374d2f920d3b446bb153f7c4072da28c910a771db506d829"
+    sha256 "df0bd6df49db8a0311f52c0cb60165995fab335de961f2f1b5032010c51658b3"
     url "https://github.com/abcdlsj/quiet/releases/download/v#{version}/Quiet_v#{version}_macos_arm64.dmg"
   end
 
   on_intel do
-    sha256 "6c57e994fbb0753dbe04af9dbaf91b142298ee64498832b247e199f217e4877b"
+    sha256 "3996d84e63de24b79fae73d40ed77ac2f99a9b6a6bffdc7c29957e13e383dffe"
     url "https://github.com/abcdlsj/quiet/releases/download/v#{version}/Quiet_v#{version}_macos_x64.dmg"
   end
 
