@@ -35,7 +35,7 @@ brew upgrade --cask               # casks
 | `quiet` | cask | 0.7.0 | Local-first personal writing and knowledge system |
 | `sumi` | cask | 6.9.0 | Self-hosted team chat where AI agents work as teammates |
 | `warren` | cask | 0.45.0 | Workbench that stays running on your machine, reachable from any client |
-| `waystone` | cask | 0.1.3 | Remote desktop controller with WebRTC port forwarding |
+| `waystone` | cask | 0.1.4 | Remote desktop controller with WebRTC port forwarding |
 | `zoet` | cask | 0.6.1 | Modular video player built with Tauri v2 and libmpv |
 <!-- table:end -->
 
