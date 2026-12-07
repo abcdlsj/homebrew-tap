@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "gauge" do
-  version "0.9.12"
-  sha256 "976b1bb158ee8e20a0c7b6255716548758ce37317cbe4ac5d02c174ebfeb2e4e"
+  version "0.9.13"
+  sha256 "9f9591ae544c812dc6a1ca284d5c656277acf2371c6725b9e996703d15b3228c"
 
   url "https://github.com/abcdlsj/gauge/releases/download/v#{version}/Gauge-#{version}-macos-universal.dmg"
   name "Gauge"
