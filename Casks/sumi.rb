@@ -2,15 +2,15 @@
 # frozen_string_literal: true
 
 cask "sumi" do
-  version "6.12.0"
+  version "6.13.0"
 
   on_arm do
-    sha256 "0cbb6f9c26c451806c4e30390a925b0d9f5d7e9e332f026e89050a9d9ea7bb58"
+    sha256 "dfcdc8807903509aed893c0a849bf16f64c292065c23aee8eaf3a7dde0cfdb86"
 
     url "https://github.com/abcdlsj/sumi/releases/download/v#{version}/Sumi-#{version}-aarch64-apple-darwin.app.zip"
   end
   on_intel do
-    sha256 "a4f28b684d7e9bda46b9c0fc74485b832471574181e2a2703b88130a6690725f"
+    sha256 "7db50d97cc86b9f178f1eeabd1ed6b85f027329208660aa2603f3eef0481ff69"
 
     url "https://github.com/abcdlsj/sumi/releases/download/v#{version}/Sumi-#{version}-x86_64-apple-darwin.app.zip"
   end
