@@ -27,13 +27,13 @@ brew upgrade --cask               # casks
 | `weft` | formula | 0.7.4 | Single-binary ingress that fronts your local services behind one port |
 | `beck` | cask | 0.4.10 | Local-first keyboard command palette for macOS |
 | `eave` | cask | 0.4.2 | Native menu bar manager with Notch integration |
-| `gauge` | cask | 0.9.13 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
+| `gauge` | cask | 0.9.14 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
 | `gaze` | cask | 0.3.2 | Fast screenshot, scrolling capture and annotation for macOS and Windows |
 | `hark` | cask | 0.2.6 | Local-first API workbench for humans and agents |
 | `kip` | cask | 0.2.24 | Quiet, cross-platform desktop coding agent built with Electrobun and Pi |
 | `lull` | cask | 0.4.6 | Eye-care companion that dims and warms your screen on a rhythm |
-| `quiet` | cask | 0.8.1 | Local-first personal writing and knowledge system |
-| `sumi` | cask | 6.13.0 | Self-hosted team chat where AI agents work as teammates |
+| `quiet` | cask | 0.8.2 | Local-first personal writing and knowledge system |
+| `sumi` | cask | 6.14.0 | Self-hosted team chat where AI agents work as teammates |
 | `warren` | cask | 0.45.0 | Workbench that stays running on your machine, reachable from any client |
 | `waystone` | cask | 0.1.5 | Remote desktop controller with WebRTC port forwarding |
 | `zoet` | cask | 0.6.3 | Modular video player built with Tauri v2 and libmpv |
