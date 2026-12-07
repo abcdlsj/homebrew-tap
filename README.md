@@ -26,7 +26,7 @@ brew upgrade --cask               # casks
 | `ember` | formula | 0.1.0 | Terminal-first Emby client with mpv playback and remote sync |
 | `weft` | formula | 0.7.4 | Single-binary ingress that fronts your local services behind one port |
 | `beck` | cask | 0.4.10 | Local-first keyboard command palette for macOS |
-| `eave` | cask | 0.4.1 | Native menu bar manager with Notch integration |
+| `eave` | cask | 0.4.2 | Native menu bar manager with Notch integration |
 | `gauge` | cask | 0.9.12 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
 | `gaze` | cask | 0.3.1 | Fast screenshot, scrolling capture and annotation for macOS and Windows |
 | `hark` | cask | 0.2.6 | Local-first API workbench for humans and agents |
