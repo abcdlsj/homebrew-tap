@@ -25,18 +25,18 @@ brew upgrade --cask               # casks
 | `drun` | formula | 0.5.0 | Refresh a Docker container with the latest image, keeping its runtime config |
 | `ember` | formula | 0.1.0 | Terminal-first Emby client with mpv playback and remote sync |
 | `weft` | formula | 0.7.4 | Single-binary ingress that fronts your local services behind one port |
-| `beck` | cask | 0.4.9 | Local-first keyboard command palette for macOS |
-| `eave` | cask | 0.4.0 | Native menu bar manager with Notch integration |
-| `gauge` | cask | 0.9.10 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
-| `gaze` | cask | 0.2.11 | Fast screenshot, scrolling capture and annotation for macOS and Windows |
-| `hark` | cask | 0.2.5 | Local-first API workbench for humans and agents |
-| `kip` | cask | 0.2.23 | Quiet, cross-platform desktop coding agent built with Electrobun and Pi |
+| `beck` | cask | 0.4.10 | Local-first keyboard command palette for macOS |
+| `eave` | cask | 0.4.1 | Native menu bar manager with Notch integration |
+| `gauge` | cask | 0.9.12 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
+| `gaze` | cask | 0.3.1 | Fast screenshot, scrolling capture and annotation for macOS and Windows |
+| `hark` | cask | 0.2.6 | Local-first API workbench for humans and agents |
+| `kip` | cask | 0.2.24 | Quiet, cross-platform desktop coding agent built with Electrobun and Pi |
 | `lull` | cask | 0.4.6 | Eye-care companion that dims and warms your screen on a rhythm |
-| `quiet` | cask | 0.8.0 | Local-first personal writing and knowledge system |
+| `quiet` | cask | 0.8.1 | Local-first personal writing and knowledge system |
 | `sumi` | cask | 6.12.0 | Self-hosted team chat where AI agents work as teammates |
 | `warren` | cask | 0.45.0 | Workbench that stays running on your machine, reachable from any client |
-| `waystone` | cask | 0.1.4 | Remote desktop controller with WebRTC port forwarding |
-| `zoet` | cask | 0.6.2 | Modular video player built with Tauri v2 and libmpv |
+| `waystone` | cask | 0.1.5 | Remote desktop controller with WebRTC port forwarding |
+| `zoet` | cask | 0.6.3 | Modular video player built with Tauri v2 and libmpv |
 <!-- table:end -->
 
 ## Layout

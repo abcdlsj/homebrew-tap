@@ -101,6 +101,20 @@ def patch_cask(text: str, layout: dict[str, str], shas: dict[str, str]) -> str:
     return text
 
 
+def refresh_readme_table() -> None:
+    """Re-run scripts/readme-table.sh so the README version column cannot drift
+    from Casks/*.rb (it used to be hand-maintained and went stale on every bump)."""
+    script = ROOT / "scripts" / "readme-table.sh"
+    if not script.exists():
+        print(f"warning: {script} missing, README table not refreshed", file=sys.stderr)
+        return
+    proc = subprocess.run(["bash", str(script)], capture_output=True, text=True)
+    if proc.returncode != 0:
+        print(f"warning: readme-table.sh failed\n{proc.stdout}{proc.stderr}", file=sys.stderr)
+        return
+    print("refreshed README.md install table")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("repo")
@@ -136,6 +150,7 @@ def main() -> int:
         return 0
     path.write_text(text)
     print(f"updated Casks/{cask_name}.rb -> {version}")
+    refresh_readme_table()
     return 0
 
 
