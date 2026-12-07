@@ -2,9 +2,9 @@
 # frozen_string_literal: true
 
 cask "hark" do
-  version "0.2.5"
+  version "0.2.6"
 
-  sha256 "1bebe7ae4ebb2cfb840d3c45791f882e2379793888b9a139f859e781893bdf5d"
+  sha256 "2342f0072d51f575583c556bef3150a0e2db4f2d1c14197e209f86006fc0b7ce"
 
   url "https://github.com/abcdlsj/hark/releases/download/v#{version}/hark_#{version}_darwin_universal.dmg"
   name "Hark"
