@@ -2,15 +2,15 @@
 # frozen_string_literal: true
 
 cask "kip" do
-  version "0.2.23"
+  version "0.2.24"
 
   on_arm do
-    sha256 "2a6cd297c21e69f5c09f544e2b0bfaa4d3540dd7d2f6e88ffd69e43456113eb8"
+    sha256 "a745425046904641e44beda82d0575a0a6a39569fbd70bfea7521a414128df63"
 
     url "https://github.com/abcdlsj/kip/releases/download/v#{version}/stable-macos-arm64-Kip.dmg"
   end
   on_intel do
-    sha256 "01ec1a49bcf9bb2b296983a50261eb72bd25a6771181f82978bb4834626826bf"
+    sha256 "56de1c8b5dfa639e0b2d33b48b57682e4e0bfde1658ef53c1d4ffa487de431d3"
 
     url "https://github.com/abcdlsj/kip/releases/download/v#{version}/stable-macos-x64-Kip.dmg"
   end
