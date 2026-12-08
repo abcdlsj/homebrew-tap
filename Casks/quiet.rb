@@ -2,15 +2,15 @@
 # frozen_string_literal: true
 
 cask "quiet" do
-  version "0.8.3"
+  version "0.8.4"
 
   on_arm do
-    sha256 "81282b147658480ff07cda13676864f99f05cd80d712617730ac8ce02727c4d4"
+    sha256 "0c8ae8c83cab4f7dac62ac108d274a52e7360f3bf3605de9400ca4b77b4d183d"
     url "https://github.com/abcdlsj/quiet/releases/download/v#{version}/Quiet_v#{version}_macos_arm64.dmg"
   end
 
   on_intel do
-    sha256 "86f803ac8673de73aaf47dd1299cfa7e326af15c2a9c5b460113afa12eaa176a"
+    sha256 "28e453a9d51c99f1ea1758f42c0b9a06d19282110fbc15fa5d0ce1efd3d80200"
     url "https://github.com/abcdlsj/quiet/releases/download/v#{version}/Quiet_v#{version}_macos_x64.dmg"
   end
 
@@ -18,7 +18,7 @@ cask "quiet" do
   desc "Local-first personal writing and knowledge system"
   homepage "https://github.com/abcdlsj/quiet"
 
-  depends_on macos: :ventura
+  depends_on :macos
 
   app "Quiet.app"
 
