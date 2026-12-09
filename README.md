@@ -25,18 +25,18 @@ brew upgrade --cask               # casks
 | `drun` | formula | 0.5.0 | Refresh a Docker container with the latest image, keeping its runtime config |
 | `ember` | formula | 0.1.0 | Terminal-first Emby client with mpv playback and remote sync |
 | `weft` | formula | 0.7.4 | Single-binary ingress that fronts your local services behind one port |
-| `beck` | cask | 0.4.10 | Local-first keyboard command palette for macOS |
-| `eave` | cask | 0.4.2 | Native menu bar manager with Notch integration |
-| `gauge` | cask | 0.9.14 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
-| `gaze` | cask | 0.4.0 | Fast screenshot, scrolling capture and annotation tool |
-| `hark` | cask | 0.2.6 | Local-first API workbench for humans and agents |
-| `kip` | cask | 0.2.24 | Quiet, cross-platform desktop coding agent built with Electrobun and Pi |
-| `lull` | cask | 0.4.6 | Eye-care companion that dims and warms your screen on a rhythm |
+| `beck` | cask | 0.4.11 | Local-first keyboard command palette for macOS |
+| `eave` | cask | 0.4.3 | Native menu bar manager with Notch integration |
+| `gauge` | cask | 0.9.15 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
+| `gaze` | cask | 0.4.1 | Fast screenshot, scrolling capture and annotation tool |
+| `hark` | cask | 0.2.7 | Local-first API workbench for humans and agents |
+| `kip` | cask | 0.2.25 | Quiet, cross-platform desktop coding agent built with Electrobun and Pi |
+| `lull` | cask | 0.4.7 | Eye-care companion that dims and warms your screen on a rhythm |
 | `quiet` | cask | 0.8.5 | Local-first personal writing and knowledge system |
 | `sumi` | cask | 6.16.0 | Self-hosted team chat where AI agents work as teammates |
 | `warren` | cask | 0.45.0 | Workbench that stays running on your machine, reachable from any client |
 | `waystone` | cask | 0.1.5 | Remote desktop controller with WebRTC port forwarding |
-| `zoet` | cask | 0.6.3 | Modular video player built with Tauri v2 and libmpv |
+| `zoet` | cask | 0.6.4 | Modular video player built with Tauri v2 and libmpv |
 <!-- table:end -->
 
 ## Layout
