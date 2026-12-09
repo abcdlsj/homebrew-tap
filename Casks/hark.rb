@@ -3,7 +3,6 @@
 
 cask "hark" do
   version "0.2.7"
-
   sha256 "ae686dfaa5cee1a2494b40ed69b4a1722531b366b8bffafcc5961681a71371ef"
 
   url "https://github.com/abcdlsj/hark/releases/download/v#{version}/hark_#{version}_darwin_universal.dmg"

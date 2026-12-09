@@ -7,7 +7,7 @@ cask "beck" do
 
   url "https://github.com/abcdlsj/beck/releases/download/v#{version}/Beck-v#{version}-aarch64.dmg"
   name "Beck"
-  desc "Local-first keyboard command palette for macOS"
+  desc "Local-first keyboard command palette"
   homepage "https://github.com/abcdlsj/beck"
 
   depends_on arch: :arm64
