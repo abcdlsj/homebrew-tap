@@ -28,7 +28,7 @@ brew upgrade --cask               # casks
 | `beck` | cask | 0.4.12 | Local-first keyboard command palette |
 | `eave` | cask | 0.4.3 | Native menu bar manager with Notch integration |
 | `gauge` | cask | 0.9.15 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
-| `gaze` | cask | 0.4.2 | Fast screenshot, scrolling capture and annotation tool |
+| `gaze` | cask | 0.4.3 | Fast screenshot, scrolling capture and annotation tool |
 | `hark` | cask | 0.2.7 | Local-first API workbench for humans and agents |
 | `kip` | cask | 0.2.25 | Quiet, cross-platform desktop coding agent built with Electrobun and Pi |
 | `lull` | cask | 0.4.9 | Eye-care companion that dims and warms your screen on a rhythm |
