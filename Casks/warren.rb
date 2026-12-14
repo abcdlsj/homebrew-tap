@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "warren" do
-  version "0.46.1"
-  sha256 "b03f99a51a9b050ae6a1bba9d9000ac9db9c44112176adde204bebbbd6ea5400"
+  version "0.47.0"
+  sha256 "35a6ccb584c75b758e15c2c979f808240278fe0b09d4c41f2e06aa0ef701e469"
 
   url "https://github.com/warren-ai-labs/warren/releases/download/v#{version}/Warren-#{version}.dmg"
   name "Warren"

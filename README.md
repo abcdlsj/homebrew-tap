@@ -34,7 +34,7 @@ brew upgrade --cask               # casks
 | `lull` | cask | 0.4.9 | Eye-care companion that dims and warms your screen on a rhythm |
 | `quiet` | cask | 0.8.7 | Local-first personal writing and knowledge system |
 | `sumi` | cask | 6.16.0 | Self-hosted team chat where AI agents work as teammates |
-| `warren` | cask | 0.46.1 | Workbench that stays running on your machine, reachable from any client |
+| `warren` | cask | 0.47.0 | Workbench that stays running on your machine, reachable from any client |
 | `waystone` | cask | 0.1.5 | Remote desktop controller with WebRTC port forwarding |
 | `zoet` | cask | 0.6.4 | Modular video player built with Tauri v2 and libmpv |
 <!-- table:end -->
