@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "lull" do
-  version "0.4.9"
-  sha256 "8f7888bbb0522ad9cfaf2f9213c828f586c8ec75c5294df738165e6ab65cbf14"
+  version "0.4.10"
+  sha256 "11d4b96dcf758be27ed9f4e4db64170caf8627106d874712a3c22c7cbfccdcc5"
 
   url "https://github.com/abcdlsj/lull/releases/download/v#{version}/Lull-v#{version}-aarch64.dmg"
   name "Lull"

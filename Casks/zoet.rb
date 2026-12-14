@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "zoet" do
-  version "0.6.4"
-  sha256 "a1de1c6ec0c238ac4880f6cd9c37fc4792063ca0991bd3ed019dfd69546fa0b4"
+  version "0.6.5"
+  sha256 "816f0adf6719022ee0384ee0b1deb9ad086cac6b06e8b008698156144a633cb5"
 
   url "https://github.com/abcdlsj/zoet/releases/download/v#{version}/Zoet_#{version}_aarch64.dmg"
   name "Zoet"
