@@ -29,11 +29,12 @@ brew upgrade --cask               # casks
 | `eave` | cask | 0.4.3 | Native menu bar manager with Notch integration |
 | `gauge` | cask | 0.9.15 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
 | `gaze` | cask | 0.4.4 | Fast screenshot, scrolling capture and annotation tool |
-| `hark` | cask | 0.2.8 | Local-first API workbench for humans and agents |
+| `hark` | cask | 0.3.0 | Local-first API workbench for humans and agents |
 | `kip` | cask | 0.2.26 | Quiet, cross-platform desktop coding agent built with Electrobun and Pi |
 | `lull` | cask | 0.4.10 | Eye-care companion that dims and warms your screen on a rhythm |
 | `quiet` | cask | 0.8.8 | Local-first personal writing and knowledge system |
 | `sumi` | cask | 6.16.0 | Self-hosted team chat where AI agents work as teammates |
+| `vane` | cask | 0.1.0 | Calm, observable network routing console powered by sing-box |
 | `warren` | cask | 0.47.0 | Workbench that stays running on your machine, reachable from any client |
 | `waystone` | cask | 0.1.5 | Remote desktop controller with WebRTC port forwarding |
 | `zoet` | cask | 0.6.5 | Modular video player built with Tauri v2 and libmpv |
