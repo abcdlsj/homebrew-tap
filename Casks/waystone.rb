@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "waystone" do
-  version "0.1.5"
-  sha256 "b960c1dce89f43282750a94b53d29dea23948308fc9c1d0c38f2a505bf6670c1"
+  version "0.1.7"
+  sha256 "cb2c2b9d29bf3a71e1d269e0d97a19b809394866530e52348987e901a4bb58d6"
 
   url "https://github.com/abcdlsj/Waystone/releases/download/v#{version}/Waystone-#{version}-aarch64.dmg"
   name "Waystone"
