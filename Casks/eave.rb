@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "eave" do
-  version "0.4.3"
-  sha256 "072868dbd994301fe0b60f54420a8b104b1e6d01fdb28bd69ad2424ae911afd7"
+  version "0.4.4"
+  sha256 "6f4e35d14a5c173bb4bc3de6d6dd0090b95e64347c9c69209a13085de2b53cb1"
 
   url "https://github.com/abcdlsj/eave/releases/download/v#{version}/eave_#{version}_darwin_universal.dmg"
   name "Eave"
