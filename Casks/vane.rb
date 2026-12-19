@@ -4,9 +4,9 @@
 cask "vane" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "31af0237d76cfdc9e061ea60760084f80d48cb6f79439930276a98416aa45a18",
-         intel: "60b250e876760a2cda43dc0ecf02743f8296fbb46649b8d36f76da622f64a93b"
+  version "0.1.2"
+  sha256 arm:   "5b6e5db4e96ee4571e885da3056ae194618e06a1544fbc901aa04b1875d8f1a5",
+         intel: "d4f747539c66be6deb64a69f92d46bf07f054f55f8305173c034d2c67969d7bf"
 
   url "https://github.com/abcdlsj/vane/releases/download/v#{version}/Vane_v#{version}_macos_#{arch}.dmg"
   name "Vane"
