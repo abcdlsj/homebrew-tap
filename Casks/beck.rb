@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "beck" do
-  version "0.4.14"
-  sha256 "ac1c33012a301c05fd56b3a1e2021792a4cfa8791b915c85df2fb60a1c3b692d"
+  version "0.4.15"
+  sha256 "3a93bcc53a6a292b7f993e74816f0ecf5923198fe03a8389785d4bc08e72ae1d"
 
   url "https://github.com/abcdlsj/beck/releases/download/v#{version}/Beck-v#{version}-aarch64.dmg"
   name "Beck"
