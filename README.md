@@ -30,7 +30,7 @@ brew upgrade --cask               # casks
 | `gauge` | cask | 0.9.17 | Menu bar dashboard for Gemini and Google Cloud quota and spend |
 | `gaze` | cask | 0.4.6 | Fast screenshot, scrolling capture and annotation tool |
 | `hark` | cask | 0.3.2 | Local-first API workbench for humans and agents |
-| `kip` | cask | 0.3.0 | Quiet, cross-platform desktop coding agent built with Electrobun and Pi |
+| `kip` | cask | 0.3.1 | Quiet, cross-platform desktop coding agent built with Electrobun and Pi |
 | `lull` | cask | 0.4.11 | Eye-care companion that dims and warms your screen on a rhythm |
 | `quiet` | cask | 0.8.12 | Local-first personal writing and knowledge system |
 | `sumi` | cask | 6.17.0 | Self-hosted team chat where AI agents work as teammates |
