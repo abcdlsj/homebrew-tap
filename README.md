@@ -37,7 +37,7 @@ brew upgrade --cask               # casks
 | `vane` | cask | 0.1.4 | Calm, observable network routing console powered by sing-box |
 | `warren` | cask | 0.47.0 | Workbench that stays running on your machine, reachable from any client |
 | `waystone` | cask | 0.1.7 | Remote desktop controller with WebRTC port forwarding |
-| `zoet` | cask | 0.6.5 | Modular video player built with Tauri v2 and libmpv |
+| `zoet` | cask | 0.6.6 | Modular video player built with Tauri v2 and libmpv |
 <!-- table:end -->
 
 ## Layout
